@@ -260,15 +260,24 @@ Full details are documented in [docs/TEST_REPORT.md](docs/TEST_REPORT.md), [docs
 
 ## Screenshots
 
-Selected screenshots from development and Atlas verification are stored in [`screenshots/`](screenshots/) and indexed in [docs/EVIDENCE_INDEX.md](docs/EVIDENCE_INDEX.md):
-- Login UI: [`screenshots/01-login.png`](screenshots/01-login.png)
-- Add Expense UI: [`screenshots/02-add-expense.png`](screenshots/02-add-expense.png)
-- Expense List & Feedback: [`screenshots/03-expense-list.png`](screenshots/03-expense-list.png)
-- Monthly Budget UI: [`screenshots/04-budget.png`](screenshots/04-budget.png)
-- MongoDB Atlas Users (`bcrypt` hashes): [`screenshots/05-atlas-users-bcrypt.png`](screenshots/05-atlas-users-bcrypt.png)
-- MongoDB Atlas Expenses: [`screenshots/06-atlas-expenses.png`](screenshots/06-atlas-expenses.png)
+Key presentation screenshots verifying the live application and MongoDB Atlas persistence (full inventory in [docs/EVIDENCE_INDEX.md](docs/EVIDENCE_INDEX.md)):
 
-*(Note: Screenshots in `01`–`04` capture the core MVP UI prior to the final dark-glass CSS refresh; updated futuristic Dashboard screenshots are marked `"Screenshot to be added"` in the Evidence Index.)*
+### 1. Login & Live API/DB Health Status
+![ExpenseFlow Login](screenshots/01-login.png)
+
+### 2. Expense Management (Add Expense, Search/Category Filter & List)
+![ExpenseFlow Expense Management](screenshots/03-expense-list.png)
+
+### 3. Monthly Budget Tracking
+![ExpenseFlow Monthly Budget](screenshots/04-budget.png)
+
+### 4. MongoDB Atlas — Users (`bcrypt` Hashed Passwords)
+![MongoDB Atlas Users](screenshots/05-atlas-users-bcrypt.png)
+
+### 5. MongoDB Atlas — Expenses (`userId`-Scoped Persistence)
+![MongoDB Atlas Expenses](screenshots/06-atlas-expenses.png)
+
+*(Note: Screenshots in `01`, `03`, and `04` capture the core MVP UI prior to the final dark-glass CSS refresh; updated futuristic Dashboard screenshots are marked `"Screenshot to be added"` in the Evidence Index.)*
 
 ---
 
