@@ -283,11 +283,19 @@ Key presentation screenshots verifying the live application and MongoDB Atlas pe
 
 ## Code0-Assisted Development
 
-CodeZero (Code0) was used for four architecture, security, and implementation reviews across Phases 1–4:
-1. Architecture Review ([`screenshots/07-code0-architecture.png`](screenshots/07-code0-architecture.png))
-2. Authentication & Security Review ([`screenshots/08-code0-auth-review.png`](screenshots/08-code0-auth-review.png))
-3. Expense Management Review ([`screenshots/09-code0-expense-review.png`](screenshots/09-code0-expense-review.png))
-4. Dashboard & Budget Review ([`screenshots/10-code0-dashboard-review.png`](screenshots/10-code0-dashboard-review.png))
+CodeZero (Code0) was used for four architecture, security, and implementation reviews across Phases 1–4 (full details in [docs/CODE0_ACTIVITIES.md](docs/CODE0_ACTIVITIES.md)):
+
+### 1. Code0 Activity 1 — Architecture Review (MVP Scope)
+![Code0 Architecture Review](screenshots/07-code0-architecture.png)
+
+### 2. Code0 Activity 2 — Authentication & Security Review
+![Code0 Auth Review](screenshots/08-code0-auth-review.png)
+
+### 3. Code0 Activity 3 — Expense Management Review
+![Code0 Expense Review](screenshots/09-code0-expense-review.png)
+
+### 4. Code0 Activity 4 — Dashboard & Budget Review
+![Code0 Dashboard and Budget Review](screenshots/10-code0-dashboard-review.png)
 
 Code0 usage limit was reached before the final Phase 5 review could be performed. Phase 5 QA was therefore completed using independent test execution and Antigravity-assisted test automation/review. See [docs/CODE0_ACTIVITIES.md](docs/CODE0_ACTIVITIES.md).
 
